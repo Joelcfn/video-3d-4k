@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vídeo 3D em 4K"
+  short_description: "Animações em 4K por perguntas, imagens ou links"
+  default_prompt: "Usa $video-3d-4k para criar uma animação original no Blender. Podes começar pela minha imagem, link do Adobe Stock ou ideia e perguntar só o que falta."
